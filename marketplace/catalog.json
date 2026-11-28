@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27T23:05:25.221842+00:00",
+  "generated_at": "2026-11-28T23:05:23.191521+00:00",
   "currency": "TWD",
   "stats": {
-    "total_reports": 221,
+    "total_reports": 222,
     "unique_products": 100,
     "categories": {
       "內容創作": 9,
@@ -1011,28 +1011,27 @@
     {
       "id": "docspark",
       "name": "DocSpark",
-      "tagline": "讓你的 API 文件在 30 秒內自動生成並隨時保持最新",
+      "tagline": "讓你的 API 文件在 60 秒內自動上線",
       "category": "開發者工具",
       "model_type": "API 文件自動生成器",
       "tier": "Enterprise",
       "price": 9800,
       "price_display": "NT$9,800",
-      "iterations": 1,
+      "iterations": 2,
       "source_dates": [
-        "2026-06-16"
+        "2026-06-16",
+        "2026-11-29"
       ],
-      "source_file": "results/2026-06-16/DocSpark-2026-06-16.md",
-      "completeness": 7,
+      "source_file": "results/2026-11-29/DocSpark-2026-11-29.md",
+      "completeness": 5,
       "includes": [
         "產品核心與價值主張",
         "目標用戶",
         "Claude Code 實作計畫",
         "7 天上線時程",
-        "變現方式",
-        "冷啟動策略（第一批用戶從哪來）",
-        "風險與應對"
+        "變現方式"
       ],
-      "preview_md": "每個開發者都知道 API 文件永遠是落後的——新功能上了，文件還停在三個月前的版本；新人接手，花兩天看程式碼才搞清楚怎麼呼叫；客戶整合時反覆發問，工程師耗在解釋上的時間比寫功能還多。DocSpark 解決的就是這件事：開發者只需連接程式碼庫（GitHub / GitLab / 本地路徑），系統自動解析路由定義、函式簽名、型別標注，用 Claude API 生成符合 OpenAPI 3.1 規範的互動式文件，並在每次 commit 後自動更新。不需要寫任何 JSDoc 或 YAML，不需要維護，上線後文件永遠是最新的。現在值得做的理由：AI 程式碼生成工具（Cursor、Claude Code）讓獨立開發者和小型 SaaS 爆炸性成長，但文件工具幾乎沒有跟上——Swagger 需要手動維護，Postman 偏向測試，ReadMe.io 昂貴且臃腫。市場存在明確缺口。\n\n---",
+      "preview_md": "### 核心問題\n\n每一位後端開發者都有同樣的痛：**寫文件比寫程式碼更痛苦**。Swagger 設定繁瑣、Postman Collection 要手動維護、新人 onboard 要花一週才搞懂 API 結構。最終結果是——文件永遠落後於程式碼。\n\n### 解決方案\n\nDocSpark 透過以下流程，將「沒有文件」變成「即時文件」：\n\n```\n你的 API 程式碼 / Postman JSON / OpenAPI YAML\n        ↓ 上傳或貼上\n    DocSpark 分析引擎\n        ↓ AI 自動解析\n  美觀、可互動的文件網頁\n        ↓ 一鍵分享\n     你的客戶 / 團隊\n```\n\n### 差異化價值主張\n\n| 競品 | 問題點 | DocSpark 的解法 |\n|------|--------|----------------|\n| Swagger UI | 需要寫 YAML，學習曲線高 | 貼程式碼就好，AI 自動產生 YAML |\n| Notion 手寫 | 完全手動，容易過時 | 自動同步，程式碼改文件自動更新 |\n| Readme.io | 月費 $99 起，一人公司負擔不起 | 免費起步，Freemium 模式 |\n| Postman Docs | 鎖在 Postman 生態系 | 任何輸入格式都吃 |\n\n### 一句話電梯簡報\n\n> \"上傳你的 API，60 秒後你有一個可以直接給客戶看的文件網站。\"\n\n---",
       "stopped": false
     },
     {
