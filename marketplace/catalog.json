@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T23:05:23.191521+00:00",
+  "generated_at": "2026-11-29T23:05:17.836484+00:00",
   "currency": "TWD",
   "stats": {
-    "total_reports": 222,
+    "total_reports": 223,
     "unique_products": 100,
     "categories": {
       "內容創作": 9,
@@ -374,29 +374,29 @@
     {
       "id": "letterstack",
       "name": "LetterStack",
-      "tagline": "讓每一位創作者都能擁有自己的訂閱電子報帝國",
+      "tagline": "讓每一位創作者都能擁有自己的訂閱帝國",
       "category": "行銷與成長",
       "model_type": "個人品牌訂閱電子報平台",
       "tier": "Enterprise",
       "price": 9800,
       "price_display": "NT$9,800",
-      "iterations": 3,
+      "iterations": 4,
       "source_dates": [
         "2026-04-27",
         "2026-08-31",
-        "2026-10-05"
+        "2026-10-05",
+        "2026-11-30"
       ],
-      "source_file": "results/2026-10-05/LetterStack-2026-10-05.md",
-      "completeness": 6,
+      "source_file": "results/2026-11-30/LetterStack-2026-11-30.md",
+      "completeness": 5,
       "includes": [
         "產品核心與價值主張",
         "目標用戶",
         "Claude Code 實作計畫",
-        "7 天上線時程",
-        "變現方式",
-        "冷啟動策略（第一批用戶從哪來）"
+        "每次對話的標準開場白模板",
+        "7 天上線時程"
       ],
-      "preview_md": "### 核心問題\n目前市場上的電子報工具（Substack、Beehiiv、ConvertKit）有三個痛點：\n1. **抽成過高**：Substack 對付費訂閱抽取 10%，長期侵蝕創作者收益\n2. **品牌自主性低**：域名、介面風格受平台限制，難以建立真正的個人品牌\n3. **數據不透明**：訂閱者數據被平台鎖住，創作者無法完整掌握受眾\n\n### 價值主張\n**「你的電子報，完全屬於你」**\n\nLetterStack 提供：\n- ✅ 自訂域名綁定（品牌完全自主）\n- ✅ 零抽成付費訂閱（收多少留多少）\n- ✅ 訂閱者數據完整匯出\n- ✅ 一鍵 AI 輔助撰寫（Claude API 整合）\n- ✅ 極簡操作介面，10 分鐘內發出第一封信\n\n### 差異化定位\n```\n競品對比矩陣：\n\n              抽成    品牌自主    AI輔助    價格\nSubstack      10%      低         無       免費起\nBeehiiv        0%      中         有       $42/月起\nLetterStack    0%      高         有       $19/月\n```\n\n---",
+      "preview_md": "### 核心問題\n\n目前市場上的電子報工具（Substack、Mailchimp、ConvertKit）存在三個致命痛點：\n\n| 痛點 | 現有工具的問題 | LetterStack 的解法 |\n|------|--------------|------------------|\n| 抽成過高 | Substack 抽取 10% 訂閱收入 | 固定月費，零抽成 |\n| 品牌感薄弱 | 所有人都在 substack.com 子域名下 | 完全自訂域名 + 主題 |\n| 功能綁架 | 數據被平台鎖住，無法遷移 | 用戶完全擁有自己的數據 |\n\n### 一句話價值主張\n\n> **「你的讀者、你的數據、你的收入——LetterStack 只是你的工具，不是你的房東。」**\n\n### 差異化定位\n\n```\n低價 ← ————————————————————— → 高價\n       LetterStack ★\n       Beehiiv ·\n                    ConvertKit ·\n                                   Substack ·\n↑ 創作者自主權高\n\n· Mailchimp\n↓ 創作者自主權低\n```\n\nLetterStack 佔據「**低價 × 高自主權**」的空缺象限。\n\n---",
       "stopped": false
     },
     {
