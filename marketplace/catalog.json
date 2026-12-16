@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T23:05:48.786849+00:00",
+  "generated_at": "2026-12-16T23:06:03.627854+00:00",
   "currency": "TWD",
   "stats": {
-    "total_reports": 239,
+    "total_reports": 240,
     "unique_products": 101,
     "categories": {
       "內容創作": 9,
@@ -1669,30 +1669,30 @@
     {
       "id": "changelog",
       "name": "ChangelogAI",
-      "tagline": "讓每一次 Git Push 自動變成專業版本公告",
+      "tagline": "讓每一次 Git Push 都自動生成專業版本公告",
       "category": "其他",
       "model_type": "AI 自動生成 Git Changelog 與版本更新公告 SaaS",
       "tier": "Enterprise",
       "price": 9800,
       "price_display": "NT$9,800",
-      "iterations": 4,
+      "iterations": 5,
       "source_dates": [
         "2026-06-29",
         "2026-08-14",
         "2026-09-14",
-        "2026-11-02"
+        "2026-11-02",
+        "2026-12-17"
       ],
-      "source_file": "results/2026-11-02/ChangelogAI-2026-11-02.md",
-      "completeness": 6,
+      "source_file": "results/2026-12-17/ChangelogAI-2026-12-17.md",
+      "completeness": 5,
       "includes": [
         "產品核心與價值主張",
         "目標用戶",
         "Claude Code 實作計畫",
         "7 天上線時程",
-        "變現方式",
-        "冷啟動策略"
+        "變現方式"
       ],
-      "preview_md": "### 痛點描述\n\n每個開發者都知道寫 Changelog 很重要，但幾乎所有人都拖延它。原因很簡單：\n\n- 寫完程式碼已經精疲力竭，沒有心力再寫人話版本說明\n- Git commit message 品質參差不齊，整理成公告耗時費力\n- 技術語言轉換為「用戶能懂的語言」需要額外思考成本\n- 一人公司或小團隊根本沒有專門的技術寫作人員\n\n### 解決方案\n\n**ChangelogAI** 透過以下流程全自動完成這件事：\n\n```\nGit Repository → 分析 Commits → AI 理解語意 → 生成多版本公告\n     ↓                ↓                ↓                ↓\n  GitHub/GitLab    diff + message    Claude API      開發者版\n  Webhook 觸發     結構化解析        語境理解        用戶版\n                                                    行銷版（社群）\n```\n\n### 核心價值主張\n\n| 對象 | 原本要花 | ChangelogAI 後 |\n|------|---------|---------------|\n| 獨立開發者 | 30–60 分鐘/次 | 0 分鐘，自動推送 |\n| 小型 SaaS 團隊 | 需要技術寫作或 PM | 完全省去 |\n| 開源專案維護者 | 手動整理 PR、Issue | 自動彙整成 Release Notes |\n\n### 差異化重點\n\n1. **三種語調輸出**：技術詳細版（給開發者）、簡潔用戶版（給產品頁面）、行銷爆點版（給 Twitter/X 發文）\n2. **中英文雙語自動生成**：台灣市場罕見，直接打入東南亞開發者社群\n3. **不需改變工作流**：只接 Webhook，commit 照舊寫，其餘全自動\n\n---",
+      "preview_md": "### 🎯 核心問題\n\n每個開發者都經歷過這個痛點：**寫完程式碼已經精疲力竭，但還要手動整理 CHANGELOG、撰寫 Release Notes、翻譯給非技術的老闆或用戶看**。這件事重要但無聊，所以大多數人要麼跳過、要麼寫得草率。\n\n### ✅ 解決方案\n\n**ChangelogAI** 連接你的 GitHub / GitLab / Bitbucket，分析每一個 commit message、PR 標題、diff 內容，自動生成三種格式的版本公告：\n\n| 輸出格式 | 受眾 | 範例 |\n|----------|------|------|\n| 技術版 CHANGELOG.md | 開發者 | `fix(auth): 修正 JWT token 過期後未清除 session 的問題` |\n| 產品版更新公告 | PM / 內部團隊 | `🔐 安全性改善：修正登入狀態異常問題，提升用戶帳號安全` |\n| 用戶版 Release Notes | 終端用戶 | `✨ 本次更新讓你的帳號更安全，不再需要重複登入` |\n\n### 💎 核心價值主張\n\n> **「Push 完就結束。公告我來寫。」**\n\n- ⏱️ 節省每次發版平均 30–90 分鐘的文件撰寫時間\n- 🌐 自動支援中英雙語輸出\n- 🔗 一鍵分享連結，直接貼到 Slack / Discord / 電子報\n- 📊 版本歷史頁面自動建立，可嵌入官網\n\n---",
       "stopped": false
     },
     {
